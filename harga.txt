@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harga | Digital Store</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff7ec; /* cream */
+            color: #4a3728;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #7b4f2c;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .judul {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 28px;
+            font-weight: 700;
+            color: #7b4f2c;
+        }
+
+        /* TABEL HARGA */
+        .harga-table {
+            width: 90%;
+            margin: 0 auto 40px auto;
+            border-collapse: collapse;
+            background-color: #fff3e2;
+            border: 1px solid #e8d3be;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .harga-table th, .harga-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8d3be;
+        }
+
+        .harga-table th {
+            background-color: #7b4f2c;
+            color: white;
+            font-weight: 600;
+        }
+
+        .harga-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .btn-beli {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #7b4f2c;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn-beli:hover {
+            background-color: #5c3a1f;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #7b4f2c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>Digital Store</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="harga.html">Harga</a>
+        <a href="testimoni.html">Testimoni</a>
+    </nav>
+</header>
+
+<!-- JUDUL -->
+<h2 class="judul">Daftar Harga Produk</h2>
+
+<!-- TABEL HARGA -->
+<table class="harga-table">
+    <thead>
+        <tr>
+            <th>Produk</th>
+            <th>Deskripsi</th>
+            <th>Harga</th>
+            <th>Beli</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Preset Lightroom</td>
+            <td>Koleksi preset estetik untuk foto profesional.</td>
+            <td>Rp 50.000</td>
+            <td><a class="btn-beli" href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Preset%20Lightroom" target="_blank">Beli</a></td>
+        </tr>
+        <tr>
+            <td>Template Canva</td>
+            <td>Template siap pakai untuk poster, feed IG, CV, dll.</td>
+            <td>Rp 40.000</td>
+            <td><a class="btn-beli" href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Template%20Canva" target="_blank">Beli</a></td>
+        </tr>
+        <tr>
+            <td>Sticker Digital</td>
+            <td>Sticker lucu & unik untuk WhatsApp & Telegram.</td>
+            <td>Rp 20.000</td>
+            <td><a class="btn-beli" href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Sticker" target="_blank">Beli</a></td>
+        </tr>
+        <tr>
+            <td>Wallpaper Estetik</td>
+            <td>Wallpaper HD dengan berbagai tema estetik.</td>
+            <td>Rp 30.000</td>
+            <td><a class="btn-beli" href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Wallpaper" target="_blank">Beli</a></td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Digital Store — Website E-Business <br>
+    Tugas Pemrograman Berbasis Web <br>
+    UNIVERSITAS SIBER ASIA
+</footer>
+
+</body>
+</html>

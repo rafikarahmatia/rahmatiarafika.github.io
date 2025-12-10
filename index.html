@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | E-Business Digital Store</title>
+
+    <!-- Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff7ec; /* cream */
+        }
+
+        /* ================= HEADER ================= */
+        header {
+            background-color: #7b4f2c; /* coklat */
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ================ HERO ================= */
+        .hero-banner img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            filter: brightness(70%);
+        }
+
+        .hero-banner {
+            position: relative;
+        }
+
+        .banner-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+        }
+	.banner-text h1 {
+    	    font-size: 37px;
+   	    font-weight: 800;
+    	    margin-bottom: 6px;   /* jarak lebih dekat */
+    	    text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+	}
+
+	.banner-text p {
+    	    font-size: 14px;
+     	    font-weight: 300;
+    	    max-width: 700px;
+   	    margin-top: 6px;      /* jarak pendek */
+   	    line-height: 1.5;     /* sedikit rapat tapi tetap terbaca */
+    	    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+	}
+
+        /* ================= PARAGRAF + KONTAK ================= */
+        .info-section {
+            width: 90%;
+            margin: 25px auto;
+            font-size: 16px;
+            color: #4a3728;
+            line-height: 1.6;
+        }
+
+        .kontak-box {
+            background: #fff3e2;
+            padding: 18px;
+            border-radius: 10px;
+            border: 1px solid #e8d3be;
+            margin-top: 15px;
+        }
+
+        .kontak-box h3 {
+            margin-top: 0;
+            color: #7b4f2c;
+        }
+
+        .kontak-box p {
+            margin: 6px 0;
+            font-size: 15px;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background-color: #7b4f2c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ========== HEADER ========== -->
+<header>
+    <h2>Digital Store</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="harga.html">Harga</a>
+        <a href="testimoni.html">Testimoni</a>
+    </nav>
+</header>
+
+<!-- ========== HERO BANNER ========== -->
+<div class="hero-banner">
+    <img src="20251208_193752.jpg" alt="Banner Digital Store">
+    <div class="banner-text">
+        <h1>Selamat Datang di Digital Store ✨</h1>
+        <p>Toko digital yang menyediakan preset Lightroom, template, sticker, dan wallpaper estetik.</p>
+    </div>
+</div>
+
+<!-- ========== INFORMASI UTAMA ========== -->
+<div class="info-section">
+    Anda dapat menghubungi kami untuk berdiskusi mengenai kebutuhan digital Anda. 
+    Mulai dari memilih preset Lightroom, template Canva, hingga produk digital lainnya. 
+    Kami siap membantu memberikan rekomendasi terbaik agar konten dan tampilan visual Anda semakin maksimal.
+
+    <div class="kontak-box">
+	<!-- Contoh penggunaan hyperlink menggunakan gambar -->
+	<h2 id="kontak">Hubungi Kami</h2>
+	<p>Jika Anda ingin memesan custom desain, silakan hubungi kami melalui link di bawah:</p>
+
+	<!-- Instagram -->
+	<a href="https://instagram.com" target="_blank">
+    		<img src="ig.png" alt="Instagram" style="width:30px; margin-right:2px">
+	</a>
+
+	<!-- Facebook -->
+	<a href="https://facebook.com" target="_blank">
+    		<img src="fb.png" alt="Facebook" style="width:30px; margin-right:2px">
+	</a>
+
+	<!-- WhatsApp -->
+	<a href="https://wa.me/6281356661725" target="_blank">
+    		<img src="wa.png" alt="WhatsApp" style="width:30px;">
+	</a>
+
+    </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+    © 2025 Digital Store — Website E-Business <br>
+    Tugas Pemrograman Berbasis Web <br>
+    UNIVERSITAS SIBER ASIA
+</footer>
+
+</body>
+</html>

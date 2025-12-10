@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk | Digital Store</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff7ec; /* cream */
+        }
+
+        /* HEADER */
+        header {
+            background-color: #7b4f2c;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .judul {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 28px;
+            font-weight: 700;
+            color: #7b4f2c;
+        }
+
+        .produk-grid {
+            width: 90%;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .produk-card {
+            background: #fff3e2;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e8d3be;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .produk-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+
+        .produk-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .produk-info {
+            padding: 15px;
+        }
+
+        .produk-info h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 700;
+            color: #7b4f2c;
+        }
+
+        .produk-info p {
+            margin-top: 6px;
+            font-size: 14px;
+            color: #4a3728;
+            line-height: 1.5;
+        }
+
+	.btn-beli {
+    	    display: block;
+    	    width: 100%;
+      	    padding: 10px 0;
+    	    background-color: #7b4f2c;
+    	    color: white;
+    	    text-align: center;
+       	    font-size: 16px;
+    	    font-weight: 600;
+   	    border: none;
+    	    cursor: pointer;
+   	    border-radius: 0 0 14px 14px;
+   	    transition: 0.3s;
+	}
+
+	.btn-beli:hover {
+     	    background-color: #5c3a1f;
+	}
+
+        /* FOOTER */
+        footer {
+            background-color: #7b4f2c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>Digital Store</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="harga.html">Harga</a>
+        <a href="testimoni.html">Testimoni</a>
+    </nav>
+</header>
+
+<!-- JUDUL -->
+<h2 class="judul">Produk Digital Kami</h2>
+
+<!-- GRID PRODUK -->
+<div class="produk-grid">
+
+    <div class="produk-card">
+        <img src="20251208_193752.jpg" alt="Preset Lightroom">
+        <div class="produk-info">
+            <h3>Preset Lightroom</h3>
+            <p>Koleksi preset estetik untuk membuat foto Anda terlihat lebih profesional hanya dalam satu klik.</p>
+        </div>
+	<a class="btn-beli" 
+   		href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Preset%20Lightroom" 
+  		target="_blank">
+   		BELI SEKARANG
+	</a>
+
+    </div>
+
+    <div class="produk-card">
+        <img src="DINDA.png" alt="Template Canva">
+        <div class="produk-info">
+            <h3>Template Canva</h3>
+            <p>Template siap pakai untuk poster, feed IG, CV, dan kebutuhan desain lainnya.</p>
+        </div>
+	<a class="btn-beli" 
+   		href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Template%20Canva" 
+  		target="_blank">
+   		BELI SEKARANG
+	</a>
+    </div>
+
+    <div class="produk-card">
+        <img src="sticker.png" alt="Sticker Digital">
+        <div class="produk-info">
+            <h3>Sticker Digital</h3>
+            <p>Sticker lucu dan unik yang bisa digunakan di WhatsApp dan Telegram.</p>
+        </div>
+	<a class="btn-beli" 
+   		href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Sticker" 
+  		target="_blank">
+   		BELI SEKARANG
+	</a>
+    </div>
+
+    <div class="produk-card">
+        <img src="wallpaper.png" alt="Wallpaper Estetik">
+        <div class="produk-info">
+            <h3>Wallpaper Estetik</h3>
+            <p>Wallpaper kualitas HD dengan berbagai tema estetik untuk HP dan laptop Anda.</p>
+        </div>
+	<a class="btn-beli" 
+   		href="https://wa.me/6281356661725?text=Halo%20kak,%20saya%20ingin%20membeli%20Wallpaper" 
+  		target="_blank">
+   		BELI SEKARANG
+	</a>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Digital Store — Website E-Business <br>
+    Tugas Pemrograman Berbasis Web <br>
+    UNIVERSITAS SIBER ASIA
+</footer>
+
+</body>
+</html>

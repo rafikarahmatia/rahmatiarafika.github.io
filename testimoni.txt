@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimoni | Digital Store</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff7ec;
+            color: #4a3728;
+        }
+
+        header {
+            background-color: #7b4f2c;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover { text-decoration: underline; }
+
+        .judul {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 28px;
+            font-weight: 700;
+            color: #7b4f2c;
+        }
+
+        .belum-ada {
+            text-align: center;
+            font-size: 18px;
+            color: #7b4f2c;
+            margin: 80px 20px;
+            padding: 30px;
+            border: 2px dashed #e8d3be;
+            border-radius: 14px;
+            background-color: #fff3e2;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        footer {
+            background-color: #7b4f2c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Digital Store</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="harga.html">Harga</a>
+        <a href="testimoni.html">Testimoni</a>
+    </nav>
+</header>
+
+<h2 class="judul">Testimoni Pelanggan</h2>
+
+<div class="belum-ada">
+    Belum ada testimoni pelanggan. Silakan cek kembali nanti.
+</div>
+
+<footer>
+    © 2025 Digital Store — Website E-Business <br>
+    Tugas Pemrograman Berbasis Web <br>
+    UNIVERSITAS SIBER ASIA
+</footer>
+
+</body>
+</html>
